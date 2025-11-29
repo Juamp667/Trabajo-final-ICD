@@ -1,0 +1,4 @@
+La variable de salida a estimar Actions_taken y no Log_exposure como está indicado en algunos repositorios.
+@outputs Actions_taken
+
+
