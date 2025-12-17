@@ -1,0 +1,15 @@
+document.querySelectorAll("p").forEach(p => {
+  p.style.textAlign = "justify";
+});
+
+document.querySelectorAll("img").forEach(img => {
+  img.style.display = "block";
+  img.style.margin = "0 auto";
+});
+
+document.querySelectorAll("table").forEach(table => {
+  table.style.marginLeft = "auto";
+  table.style.marginRight = "auto";
+});
+
+
